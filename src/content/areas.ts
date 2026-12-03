@@ -16,6 +16,21 @@ export type Area = {
 
 export const areas: Area[] = [
   {
+    id: "fachada",
+    label: "Fachada",
+    title: "Fachada",
+    intro:
+      "A UP Fitness Zona Sul ocupa um prédio inteiro na rua: fachada preta com o logo em amarelo, dois andares de janelas e vagas na porta para quem chega de carro ou de moto.",
+    points: [
+      { title: "Fácil de achar", text: "Prédio de fachada preta com o logo UP em amarelo, na Zona Sul de Lavras." },
+      { title: "Vagas na porta", text: "Estacionamento em frente à entrada, com espaço para carros e motos." },
+      { title: "Entrada direta", text: "Da calçada você entra pela porta amarela e sobe direto para o piso de treino." },
+    ],
+    photos: [
+      { src: asset("/images/fachada-rua.jpg"), width: 1600, height: 900, alt: "Fachada preta da UP Fitness Zona Sul com logo amarelo e carros estacionados em frente" },
+    ],
+  },
+  {
     id: "kids",
     label: "Área Kids",
     title: "Área Kids",

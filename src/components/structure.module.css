@@ -21,11 +21,20 @@
   margin: 0;
 }
 
+.wide {
+  grid-column: 1 / -1;
+}
+
 .frame {
   aspect-ratio: 3 / 4;
   overflow: hidden;
   border-radius: 12px;
   background: var(--ground-3);
+}
+
+/* Depois de .frame: a foto larga do andar de cima é 16:9. */
+.frameWide {
+  aspect-ratio: 16 / 9;
 }
 
 .frame :global(img) {

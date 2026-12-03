@@ -220,7 +220,17 @@ export const photos = {
     license: "Instagram oficial; edição assistida por IA para remover arte promocional",
     page: "https://www.instagram.com/p/DfFEsozRnQF/",
   },
-  // Floor photos sent by the client (2026-11-19).
+  // Floor photos sent by the client (2026-11-19; the wide upper-floor shot on 2026-12-03).
+  upperFloorWide: {
+    src: asset("/images/piso-superior-amplo.jpg"),
+    width: 1280,
+    height: 720,
+    alt: "Andar de cima da UP Fitness Zona Sul: fileiras de máquinas amarelas e pretas sob luminárias em zigue-zague",
+    caption: "Andar de cima da UP Fitness Zona Sul.",
+    credit: "UP Fitness Lavras",
+    license: "Foto fornecida pela academia",
+    page: "https://www.instagram.com/upfitness_lavras/",
+  },
   upperFloor: {
     src: asset("/images/piso-superior.jpg"),
     width: 960,
