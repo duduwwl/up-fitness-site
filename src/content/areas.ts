@@ -41,7 +41,11 @@ export const areas: Area[] = [
       { title: "Primeiro contato", text: "Ponto de partida para conhecer a academia e agendar a sua visita." },
       { title: "Ambiente climatizado", text: "Recepção climatizada, no mesmo padrão do restante da unidade." },
     ],
-    photos: [],
+    photos: [
+      { src: asset("/images/recepcao-1.jpg"), width: 900, height: 1600, alt: "Balcão da recepção com catraca, parede amarela e prateleira de troféus" },
+      { src: asset("/images/recepcao-2.jpg"), width: 1199, height: 1312, alt: "Entrada da recepção com poltrona, plantas e tapete UP, com o piso de treino ao fundo" },
+      { src: asset("/images/recepcao-3.jpg"), width: 1600, height: 900, alt: "Sofá e poltronas pretas da espera, de frente para o piso de musculação" },
+    ],
   },
   {
     id: "convivencia",
