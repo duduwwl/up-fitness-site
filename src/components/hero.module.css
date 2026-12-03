@@ -13,6 +13,8 @@
 .hero::before { content: ""; position: absolute; inset: 0; background: rgb(0 0 0 / .58); z-index: -1; }
 .intro { text-align: center; padding-block: clamp(80px, 12vh, 160px); }
 .title { font-size: clamp(5rem, 15.5vw, 15rem); line-height: .95; letter-spacing: -.035em; color: var(--yellow); }
+/* O "UP" vem da logo, com a seta: altura das letras casada com as maiúsculas, base na linha do texto. */
+.titleMark { display: inline-block; height: .95em; width: auto; vertical-align: baseline; margin-left: .05em; }
 .lede { max-width: 48ch; margin: 28px auto 0; font-size: clamp(1rem, 1.7vw, 1.35rem); line-height: 1.55; color: var(--white); }
 .actions { display: flex; justify-content: center; align-items: center; gap: 28px; flex-wrap: wrap; margin-top: 32px; }
 .scrollCue {

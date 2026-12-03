@@ -1,10 +1,11 @@
 import { TextEffects } from "./text-effects";
 import { checkedAt, plans } from "@/content/site";
-import { planSlug } from "@/lib/plans";
 import { Reveal, RevealItem } from "./reveal";
 import styles from "./plans.module.css";
 
 const checkedDate = new Date(`${checkedAt}T12:00:00`).toLocaleDateString("pt-BR");
+// Só os planos recorrentes: os que levam ao cadastro oficial da academia.
+const recurringPlans = plans.filter((plan) => plan.signupUrl);
 
 function CheckIcon() {
   return (
@@ -25,17 +26,17 @@ export function Plans() {
               <span id="planos-title">Um plano para cada rotina</span>
             </RevealItem>
             <RevealItem as="p" className={styles.lede}>
-              Treine no meio do dia por menos ou escolha horário livre com valores menores nos planos longos.
+              Horário livre em todos eles: quanto mais longo o plano, menor a mensalidade.
             </RevealItem>
           </Reveal>
 
           <ol className={styles.tiles}>
-            {plans.map((plan, index) => (
+            {recurringPlans.map((plan, index) => (
               <RevealItem
                 scale
                 as="li"
                 key={plan.name}
-                className={`${styles.tile} ${index === 0 ? styles.economic : ""} ${index === plans.length - 1 ? styles.best : ""}`}
+                className={`${styles.tile} ${index === recurringPlans.length - 1 ? styles.best : ""}`}
               >
                 <div className={styles.tileBody}>
                   <div className={styles.cardHead}>
@@ -49,26 +50,16 @@ export function Plans() {
                   </div>
                   <p className={styles.schedule}>{plan.schedule}</p>
 
-                  {plan.signupUrl ? (
-                    <a
-                      className={styles.cta}
-                      data-ui
-                      href={plan.signupUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                    >
-                      Escolher plano {plan.name}
-                      <span className="visually-hidden"> (cadastro da academia, abre em nova aba)</span>
-                    </a>
-                  ) : (
-                    <a
-                      className={styles.cta}
-                      data-ui
-                      href={`/up-fitness-site/contratacao/?plano=${planSlug(plan.name)}`}
-                    >
-                      Escolher plano {plan.name}
-                    </a>
-                  )}
+                  <a
+                    className={styles.cta}
+                    data-ui
+                    href={plan.signupUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Escolher plano {plan.name}
+                    <span className="visually-hidden"> (cadastro da academia, abre em nova aba)</span>
+                  </a>
 
                   <p className={styles.includes}>Inclui</p>
                   <ul className={styles.features}>
@@ -82,8 +73,8 @@ export function Plans() {
           </ol>
 
           <p className={`small soft ${styles.note}`}>
-            Valores consultados em {checkedDate}. Adesão, fidelidade, reajustes e disponibilidade
-            do plano econômico devem ser confirmados na assinatura. A unidade também aceita Gympass e TotalPass.
+            Valores consultados em {checkedDate}. Adesão, fidelidade e reajustes devem ser
+            confirmados na assinatura. A unidade também aceita Gympass e TotalPass.
           </p>
         </div>
       </section>

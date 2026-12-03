@@ -1,6 +1,7 @@
 "use client";
 
 import { TextEffects } from "./text-effects";
+import { UpLogotype } from "./icons";
 import { useEffect, useRef } from "react";
 import { brand } from "@/content/site";
 import { visitMessage, whatsappUrl } from "@/lib/links";
@@ -34,7 +35,11 @@ export function Hero() {
         </video>
 
         <div className={`wrap ${styles.intro}`}>
-          <h1 id="hero-title" className={`display ${styles.title}`}>Dê um UP</h1>
+          <h1 id="hero-title" className={`display ${styles.title}`}>
+            {"Dê um "}
+            <UpLogotype className={styles.titleMark} />
+            <span className="visually-hidden">UP</span>
+          </h1>
           <p className={styles.lede}>{brand.tagline}</p>
           <div className={styles.actions}>
             <a className="btn btn-yellow" href={whatsappUrl(visitMessage)} target="_blank" rel="noopener noreferrer">

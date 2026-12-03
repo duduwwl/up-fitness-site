@@ -13,14 +13,15 @@ test("brand opening dismisses and stays dismissed within session", async ({ page
 test("plans include correct access and benefits", async ({ page }) => {
   await page.goto("/#planos");
   const cards = page.locator("#planos ol > li");
-  await expect(cards).toHaveCount(5);
-  await expect(cards.first()).toContainText("Acesso das 12h às 16h");
-  for (const [i, card] of (await cards.all()).entries()) {
+  // Só os recorrentes: Bimestral, Trimestral, Semestral e Anual.
+  await expect(cards).toHaveCount(4);
+  for (const card of await cards.all()) {
+    await expect(card).toContainText("Acesso em todo o horário");
     await expect(card).toContainText("Equipamentos importados");
     await expect(card).toContainText("Ambiente climatizado");
     await expect(card).not.toContainText(/parcelas,.*meses/);
-    // Econômico keeps the on-site checkout; the others open the academy's Actuar sign-up.
-    await expect(card.locator("a")).toHaveAttribute("href", i === 0 ? /contratacao\// : /^https:\/\/upfitness\.actuar\.com\/#\/cadastro\//);
+    // Todos levam ao cadastro oficial da academia, no Actuar.
+    await expect(card.locator("a")).toHaveAttribute("href", /^https:\/\/upfitness\.actuar\.com\/#\/cadastro\//);
   }
 });
 
