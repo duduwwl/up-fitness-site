@@ -24,6 +24,8 @@ const description = `Academia de musculação na Zona Sul de Lavras (MG): dois a
 export const metadata: Metadata = {
   // Endereço canônico do site; o build do GitHub Pages passa o dele por NEXT_PUBLIC_SITE_URL.
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://upfitnessacademias.com.br/"),
+  // O site responde em dois domínios; este é o oficial para busca e compartilhamento.
+  alternates: { canonical: "/" },
   title: "UP Fitness Zona Sul | Academia em Lavras, MG",
   description,
   applicationName: "UP Fitness",
