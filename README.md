@@ -51,6 +51,11 @@ Todos os dados comerciais (preços, horários, endereço, contatos, fotos e cré
 Trocar as imagens ilustrativas por fotos autorizadas da unidade e o logo oficial em vetor.
 
 ## Publicação
-GitHub Pages: https://duduwwl.github.io/up-fitness-site/
-Build estático em out/; basePath /up-fitness-site. Atualizações na main publicam automaticamente.
+Site no ar: https://upfitnessacademias.com.br e https://academiaupfitness.com (Vercel, projeto `up-fitness-site`).
+Cópia no GitHub Pages: https://duduwwl.github.io/up-fitness-site/
+
+Build estático em `out/`. Um push na `main` publica nos dois. Na Vercel o site fica na raiz
+do domínio; o Pages serve numa subpasta e por isso o workflow define
+`NEXT_PUBLIC_BASE_PATH=/up-fitness-site`. Todo caminho de `public/` passa por `asset()`
+(`src/lib/base-path.ts`), que aplica esse prefixo.
 

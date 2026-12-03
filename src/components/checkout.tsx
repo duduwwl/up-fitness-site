@@ -3,6 +3,7 @@
 import { useEffect, useRef, useSyncExternalStore, useState, type FormEvent } from "react";
 import { plans } from "@/content/site";
 import { getPlanBySlug, planSlug } from "@/lib/plans";
+import { asset } from "@/lib/base-path";
 import { whatsappUrl } from "@/lib/links";
 import styles from "./checkout.module.css";
 
@@ -23,7 +24,7 @@ export function Checkout() {
     setStep(2);
   }
   return <div className={styles.page}>
-    <header className={styles.header}><a href="/up-fitness-site/">UP FITNESS</a><a href="/up-fitness-site/#planos">Voltar aos planos</a></header>
+    <header className={styles.header}><a href={asset("/")}>UP FITNESS</a><a href={asset("/#planos")}>Voltar aos planos</a></header>
     <p className={styles.notice}>Demonstração — nenhum pagamento será realizado. Use dados fictícios.</p>
     <div className={styles.grid}>
       <section className={styles.content}>

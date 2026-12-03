@@ -22,7 +22,8 @@ const weekday = hours[0];
 const description = `Academia de musculação na Zona Sul de Lavras (MG): dois andares climatizados, equipamentos importados, aberta de ${weekday.label.toLowerCase()} das ${rangeText(weekday.open, weekday.close)}. Planos com horário livre.`;
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://duduwwl.github.io/up-fitness-site/"),
+  // Endereço canônico do site; o build do GitHub Pages passa o dele por NEXT_PUBLIC_SITE_URL.
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://upfitnessacademias.com.br/"),
   title: "UP Fitness Zona Sul | Academia em Lavras, MG",
   description,
   applicationName: "UP Fitness",

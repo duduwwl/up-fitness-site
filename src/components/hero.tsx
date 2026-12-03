@@ -4,6 +4,7 @@ import { TextEffects } from "./text-effects";
 import { UpLogotype } from "./icons";
 import { useEffect, useRef } from "react";
 import { brand } from "@/content/site";
+import { asset } from "@/lib/base-path";
 import { visitMessage, whatsappUrl } from "@/lib/links";
 import styles from "./hero.module.css";
 
@@ -26,12 +27,12 @@ export function Hero() {
           loop
           playsInline
           preload="metadata"
-          poster="/up-fitness-site/images/hero-gym-poster.webp"
+          poster={asset("/images/hero-gym-poster.webp")}
           aria-hidden="true"
           tabIndex={-1}
         >
-          <source media="(max-width: 767px)" src="/up-fitness-site/videos/hero-gym-mobile.mp4" type="video/mp4" />
-          <source src="/up-fitness-site/videos/hero-gym.mp4" type="video/mp4" />
+          <source media="(max-width: 767px)" src={asset("/videos/hero-gym-mobile.mp4")} type="video/mp4" />
+          <source src={asset("/videos/hero-gym.mp4")} type="video/mp4" />
         </video>
 
         <div className={`wrap ${styles.intro}`}>

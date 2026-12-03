@@ -1,8 +1,9 @@
-// Single source of truth for every business fact on the site.
+﻿// Single source of truth for every business fact on the site.
 // Each block names its public source and the date it was checked (2026-10-29).
 // Anything not confirmed lives in `pending` and is NOT rendered as fact.
 
 import type { AreaPhoto, Area } from "./areas";
+import { asset } from "@/lib/base-path";
 
 export const checkedAt = "2026-10-29";
 
@@ -190,7 +191,7 @@ export type Photo = {
 // Photos published by the official @upfitness_lavras profile.
 export const photos = {
   dayUse: {
-    src: "/up-fitness-site/images/instagram-day-use-clean.webp",
+    src: asset("/images/instagram-day-use-clean.webp"),
     width: 1121,
     height: 1403,
     alt: "Aluna se alongando entre os equipamentos da UP Fitness Zona Sul",
@@ -200,7 +201,7 @@ export const photos = {
     page: "https://www.instagram.com/p/Dd4sZpCSoQU/",
   },
   tour: {
-    src: "/up-fitness-site/images/instagram-tour.webp",
+    src: asset("/images/instagram-tour.webp"),
     width: 1080,
     height: 1917,
     alt: "Fachada da UP Fitness Zona Sul e aluna em frente à unidade",
@@ -210,7 +211,7 @@ export const photos = {
     page: "https://www.instagram.com/reel/DdRS6LAx-dT/",
   },
   parking: {
-    src: "/up-fitness-site/images/up-facade-clean.webp",
+    src: asset("/images/up-facade-clean.webp"),
     width: 1672,
     height: 941,
     alt: "Fachada e estacionamento da UP Fitness Zona Sul",
@@ -221,7 +222,7 @@ export const photos = {
   },
   // Floor photos sent by the client (2026-11-19).
   upperFloor: {
-    src: "/up-fitness-site/images/piso-superior.jpg",
+    src: asset("/images/piso-superior.jpg"),
     width: 960,
     height: 1280,
     alt: "Piso de musculação com halteres, bancos e máquinas sob teto alto na UP Fitness Zona Sul",
@@ -231,7 +232,7 @@ export const photos = {
     page: "https://www.instagram.com/upfitness_lavras/",
   },
   lowerFloor: {
-    src: "/up-fitness-site/images/piso-inferior.jpg",
+    src: asset("/images/piso-inferior.jpg"),
     width: 960,
     height: 1280,
     alt: "Piso com pista vermelha, gramado sintético e máquinas na UP Fitness Zona Sul",
@@ -241,7 +242,7 @@ export const photos = {
     page: "https://www.instagram.com/upfitness_lavras/",
   },
   training: {
-    src: "/up-fitness-site/images/instagram-treino.webp",
+    src: asset("/images/instagram-treino.webp"),
     width: 720,
     height: 1280,
     alt: "Aluna treinando na esteira dentro da UP Fitness Zona Sul",
@@ -252,7 +253,7 @@ export const photos = {
   },
   team: {
     // Cover of the reel chosen by the client (2026-11-19).
-    src: "/up-fitness-site/images/instagram-neon-biceps.webp",
+    src: asset("/images/instagram-neon-biceps.webp"),
     width: 1080,
     height: 1918,
     alt: "Duas mulheres fazendo pose de força em frente ao neon de bíceps da UP Fitness Zona Sul",
@@ -279,7 +280,7 @@ export const parkingInfo = {
     { title: "Sem estresse", text: "Chegue perto do horário do seu treino: vaga garantida dentro do pátio da academia." },
   ],
   photo: {
-    src: "/up-fitness-site/images/up-facade-clean.webp",
+    src: asset("/images/up-facade-clean.webp"),
     width: 1672,
     height: 941,
     alt: "Estacionamento próprio da UP Fitness Zona Sul, em frente à fachada da academia",
@@ -309,13 +310,13 @@ export const equipmentInfo = {
   ],
   photos: [
     // Fotos da unidade enviadas pelo cliente (2026-11-23): equipamentos reais nas cores UP.
-    { src: "/up-fitness-site/images/equip-halteres-up.webp", width: 1031, height: 1375, alt: "Rack de halteres com a marca UP Fitness, parede verde com o logo UP e esteiras ao fundo" },
-    { src: "/up-fitness-site/images/equip-esteiras-corrida.webp", width: 1031, height: 1375, alt: "Alunos correndo nas esteiras KX9000 sobre a pista vermelha, com o logo UP na parede verde" },
-    { src: "/up-fitness-site/images/equip-legpress-matrix.webp", width: 1100, height: 1204, alt: "Fileira de leg press Matrix no piso de musculação da UP Fitness" },
-    { src: "/up-fitness-site/images/equip-remada-amarela.webp", width: 773, height: 1375, alt: "Máquina de remada articulada amarela UP Sport Brasil no piso da UP Fitness" },
-    { src: "/up-fitness-site/images/equip-supino-amarelo.webp", width: 773, height: 1375, alt: "Supino articulado amarelo UP Sport Brasil com piso vermelho na UP Fitness" },
-    { src: "/up-fitness-site/images/equip-rosca-scott.webp", width: 1024, height: 1280, alt: "Rosca scott amarela UP Sport Brasil no piso de musculação da UP Fitness" },
-    { src: "/up-fitness-site/images/equip-mesa-flexora.webp", width: 1024, height: 1280, alt: "Mesa flexora e extensora UP Sport Brasil na UP Fitness" },
+    { src: asset("/images/equip-halteres-up.webp"), width: 1031, height: 1375, alt: "Rack de halteres com a marca UP Fitness, parede verde com o logo UP e esteiras ao fundo" },
+    { src: asset("/images/equip-esteiras-corrida.webp"), width: 1031, height: 1375, alt: "Alunos correndo nas esteiras KX9000 sobre a pista vermelha, com o logo UP na parede verde" },
+    { src: asset("/images/equip-legpress-matrix.webp"), width: 1100, height: 1204, alt: "Fileira de leg press Matrix no piso de musculação da UP Fitness" },
+    { src: asset("/images/equip-remada-amarela.webp"), width: 773, height: 1375, alt: "Máquina de remada articulada amarela UP Sport Brasil no piso da UP Fitness" },
+    { src: asset("/images/equip-supino-amarelo.webp"), width: 773, height: 1375, alt: "Supino articulado amarelo UP Sport Brasil com piso vermelho na UP Fitness" },
+    { src: asset("/images/equip-rosca-scott.webp"), width: 1024, height: 1280, alt: "Rosca scott amarela UP Sport Brasil no piso de musculação da UP Fitness" },
+    { src: asset("/images/equip-mesa-flexora.webp"), width: 1024, height: 1280, alt: "Mesa flexora e extensora UP Sport Brasil na UP Fitness" },
   ] as AreaPhoto[],
 };
 

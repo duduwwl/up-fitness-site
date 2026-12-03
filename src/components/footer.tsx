@@ -1,6 +1,7 @@
 import { TextEffects } from "./text-effects";
 import Image from "next/image";
 import { address, checkedAt, contact, mapsUrl } from "@/content/site";
+import { asset } from "@/lib/base-path";
 import { visitMessage, whatsappUrl } from "@/lib/links";
 import { navItems } from "@/lib/nav";
 import styles from "./footer.module.css";
@@ -18,7 +19,7 @@ export function Footer() {
         <a className={styles.logoLink} href="#inicio" aria-label="UP Fitness — voltar ao início">
           <Image
             className={styles.logo}
-            src="/up-fitness-site/images/up-logo-preto.webp"
+            src={asset("/images/up-logo-preto.webp")}
             width={320}
             height={320}
             alt="UP Fitness"

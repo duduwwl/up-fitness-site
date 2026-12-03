@@ -24,7 +24,11 @@ jobs:
           node-version: 24
           cache: pnpm
       - run: pnpm install --frozen-lockfile
+        # No Pages o site mora numa subpasta; na Vercel ele fica na raiz do domínio.
       - run: pnpm check
+        env:
+          NEXT_PUBLIC_BASE_PATH: /up-fitness-site
+          NEXT_PUBLIC_SITE_URL: https://duduwwl.github.io/up-fitness-site/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -3,7 +3,8 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   output: "export",
   trailingSlash: true,
-  basePath: "/up-fitness-site",
+  // Só o GitHub Pages serve o site numa subpasta; no domínio próprio ele fica na raiz.
+  basePath: process.env.NEXT_PUBLIC_BASE_PATH || undefined,
   images: { unoptimized: true },
   turbopack: {
     rules: {

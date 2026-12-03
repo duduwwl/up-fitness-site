@@ -1,5 +1,7 @@
-// Áreas da academia — fotos publicadas pela unidade (enviadas pelo cliente / @upfitness_lavras).
+﻿// Áreas da academia — fotos publicadas pela unidade (enviadas pelo cliente / @upfitness_lavras).
 // Área sem foto confirmada fica com photos: [] e é renderizada só com texto (nada é inventado).
+
+import { asset } from "@/lib/base-path";
 
 export type AreaPhoto = { src: string; width: number; height: number; alt: string };
 
@@ -25,7 +27,7 @@ export const areas: Area[] = [
       { title: "Piso emborrachado", text: "Piso de borracha preta, macio e antiderrapante, pensado para o movimento das crianças." },
     ],
     photos: [
-      { src: "/up-fitness-site/images/area-kids.jpg", width: 960, height: 1280, alt: "Área kids da UP Fitness com tenda, mesas infantis e mural colorido" },
+      { src: asset("/images/area-kids.jpg"), width: 960, height: 1280, alt: "Área kids da UP Fitness com tenda, mesas infantis e mural colorido" },
     ],
   },
   {
@@ -53,9 +55,9 @@ export const areas: Area[] = [
       { title: "Sala de avaliação", text: "Sala reservada para avaliações e atendimento, ao lado da convivência." },
     ],
     photos: [
-      { src: "/up-fitness-site/images/convivencia-1.jpg", width: 900, height: 1600, alt: "Poltronas e tapete da área de convivência da UP Fitness" },
-      { src: "/up-fitness-site/images/convivencia-2.jpg", width: 900, height: 1600, alt: "Mesas com cadeiras e sofás da área de convivência, com parede verde UP ao fundo" },
-      { src: "/up-fitness-site/images/convivencia-3.jpg", width: 901, height: 1600, alt: "Aparador com dispenser de café e quadros na área de convivência" },
+      { src: asset("/images/convivencia-1.jpg"), width: 900, height: 1600, alt: "Poltronas e tapete da área de convivência da UP Fitness" },
+      { src: asset("/images/convivencia-2.jpg"), width: 900, height: 1600, alt: "Mesas com cadeiras e sofás da área de convivência, com parede verde UP ao fundo" },
+      { src: asset("/images/convivencia-3.jpg"), width: 901, height: 1600, alt: "Aparador com dispenser de café e quadros na área de convivência" },
     ],
   },
 ];

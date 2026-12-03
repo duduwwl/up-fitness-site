@@ -4,7 +4,7 @@ import { extname, join, normalize } from "node:path";
 
 const port = Number(process.argv[2] ?? 3108);
 const root = join(process.cwd(), "out");
-const basePath = "/up-fitness-site";
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const types = {
   ".css": "text/css",
   ".html": "text/html",
