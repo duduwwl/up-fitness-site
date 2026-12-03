@@ -1,6 +1,9 @@
 {
   "redirects": [
     { "source": "/up-fitness-site", "destination": "/", "permanent": true },
+    { "source": "/up-fitness-site/", "destination": "/", "permanent": true },
+    { "source": "/up-fitness-site/contratacao", "destination": "/contratacao/", "permanent": true },
+    { "source": "/up-fitness-site/contratacao/", "destination": "/contratacao/", "permanent": true },
     { "source": "/up-fitness-site/:path*", "destination": "/:path*", "permanent": true }
   ]
 }
