@@ -51,7 +51,8 @@ Todos os dados comerciais (preços, horários, endereço, contatos, fotos e cré
 Trocar as imagens ilustrativas por fotos autorizadas da unidade e o logo oficial em vetor.
 
 ## Publicação
-Site no ar: https://upfitnessacademias.com.br e https://academiaupfitness.com (Vercel, projeto `up-fitness-site`).
+Site no ar: https://upfitnessacademias.com.br (endereço oficial, o canonical aponta para ele)
+e https://academiaupfitness.com — os dois na Vercel, projeto `up-fitness-site`.
 Cópia no GitHub Pages: https://duduwwl.github.io/up-fitness-site/
 
 Build estático em `out/`. Um push na `main` publica nos dois. Na Vercel o site fica na raiz

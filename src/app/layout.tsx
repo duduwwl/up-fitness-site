@@ -22,8 +22,9 @@ const weekday = hours[0];
 const description = `Academia de musculação na Zona Sul de Lavras (MG): dois andares climatizados, equipamentos importados, aberta de ${weekday.label.toLowerCase()} das ${rangeText(weekday.open, weekday.close)}. Planos com horário livre.`;
 
 export const metadata: Metadata = {
-  // Endereço canônico do site; o build do GitHub Pages passa o dele por NEXT_PUBLIC_SITE_URL.
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://upfitnessacademias.com.br/"),
+  // Endereço oficial do site. Variável própria: NEXT_PUBLIC_SITE_URL já existe no projeto
+  // da Vercel apontando para o domínio .vercel.app, que não é o endereço do negócio.
+  metadataBase: new URL(process.env.NEXT_PUBLIC_CANONICAL_URL ?? "https://upfitnessacademias.com.br/"),
   // O site responde em dois domínios; este é o oficial para busca e compartilhamento.
   alternates: { canonical: "/" },
   title: "UP Fitness Zona Sul | Academia em Lavras, MG",
