@@ -30,6 +30,8 @@ export const metadata: Metadata = {
   title: "UP Fitness Zona Sul | Academia em Lavras, MG",
   description,
   applicationName: "UP Fitness",
+  // Propriedade do Search Console (upfitnessacademias.com.br).
+  verification: { google: "hjsUuYCWK1-7rzdoQVz9CuS1looJPcLE_Gizk-F6QMo" },
   openGraph: {
     title: "UP Fitness Zona Sul · Lavras",
     description,
